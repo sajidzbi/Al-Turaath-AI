@@ -1,0 +1,6 @@
+Al-Turaath AI - Smart Routing update
+Replace index.html and sw.js in the existing GitHub Pages repository. Keep all other existing assets unchanged. Do not delete the original repository or its fonts/icons. Commit both files together. Reload the site after GitHub Pages deployment.
+
+Model quota values are local conservative estimates based on supplied AI Studio project limits. All keys share the same local counter; Google's project quotas are authoritative. No API keys are included in new backups. Newly saved keys are memory-only unless Remember keys is selected; old saved keys may still be loaded until settings are saved or keys deleted. Browser-only apps cannot hide code, prompts or in-use keys. Use a free-tier project without billing to avoid unexpected charges. Existing backups may contain plaintext keys. Rotate exposed keys. Firebase rules are not verified.
+
+Search: Gemini 2.5 only; when live grounding is absent, research responses carry a warning. Gemma is restricted to supplied-text editing tasks; it is not the default Islamic research model. No direct API or live browser tests were performed. JavaScript syntax and local routing/quota tests passed. Model IDs and availability may vary; unsupported models fall back. Actual scholarly accuracy requires human verification. The original system prompt is preserved.
